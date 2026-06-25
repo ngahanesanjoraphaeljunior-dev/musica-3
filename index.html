@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MeloShop — Accessoires Musicaux Douala</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="mus.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark"><i class="fa-solid fa-music"></i></div>
+      <div class="logo-name">Melo<span>Shop</span></div>
+    </a>
+    <div class="header-search">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="Chercher un instrument, accessoire..." id="searchInput" oninput="liveSearch()">
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link active">Accueil</a>
+      <a href="catalogue.html" class="nav-link">Catalogue</a>
+      <a href="panier.html" class="nav-link">Panier</a>
+    </nav>
+    <a href="panier.html" class="cart-btn">
+      <i class="fa-solid fa-bag-shopping"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div>
+      <p class="hero-eyebrow">📍 Douala, Cameroun · Livraison express</p>
+      <h1 class="hero-title">
+        La musique mérite<br>les meilleurs <em>instruments</em>
+      </h1>
+      <p class="hero-subtitle">
+        Cordes, câbles, pédales d'effets, housses, accordeurs — tout ce qu'il faut pour jouer, protéger et sublimer votre instrument.
+      </p>
+      <div class="hero-actions">
+        <a href="catalogue.html" class="btn-primary">
+          <i class="fa-solid fa-store"></i> Voir le catalogue
+        </a>
+        <a href="catalogue.html?cat=guitare" class="btn-ghost">
+          <i class="fa-solid fa-guitar"></i> Guitare & Basse
+        </a>
+      </div>
+    </div>
+    <div class="hero-instruments">
+      <a href="catalogue.html?cat=guitare" class="hero-instr-card">
+        <span class="hero-instr-icon">🎸</span>
+        <span class="hero-instr-name">Guitare</span>
+        <span class="hero-instr-count">14 produits</span>
+      </a>
+      <a href="catalogue.html?cat=piano" class="hero-instr-card">
+        <span class="hero-instr-icon">🎹</span>
+        <span class="hero-instr-name">Piano & Clavier</span>
+        <span class="hero-instr-count">8 produits</span>
+      </a>
+      <a href="catalogue.html?cat=batterie" class="hero-instr-card">
+        <span class="hero-instr-icon">🥁</span>
+        <span class="hero-instr-name">Batterie</span>
+        <span class="hero-instr-count">11 produits</span>
+      </a>
+      <a href="catalogue.html?cat=studio" class="hero-instr-card">
+        <span class="hero-instr-icon">🎚️</span>
+        <span class="hero-instr-name">Studio & Son</span>
+        <span class="hero-instr-count">9 produits</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat">
+      <div class="stat-number">200+</div>
+      <div class="stat-label">Produits en stock</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">24h</div>
+      <div class="stat-label">Livraison Douala</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">6 mois</div>
+      <div class="stat-label">Garantie produit</div>
+    </div>
+    <div class="stat">
+      <div class="stat-number">98%</div>
+      <div class="stat-label">Clients satisfaits</div>
+    </div>
+  </div>
+</div>
+
+<!-- CATÉGORIES -->
+<section class="section">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Parcourir par famille</p>
+        <h2 class="section-title">Nos catégories</h2>
+      </div>
+      <a href="catalogue.html" class="see-all">Tout voir <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="categories-grid">
+      <a href="catalogue.html?cat=guitare" class="cat-card">
+        <div class="cat-icon-wrap" style="background:#FFF3E8">🎸</div>
+        <div class="cat-name">Guitare & Basse</div>
+        <div class="cat-count">14 articles</div>
+      </a>
+      <a href="catalogue.html?cat=piano" class="cat-card">
+        <div class="cat-icon-wrap" style="background:#E8F0FF">🎹</div>
+        <div class="cat-name">Piano & Clavier</div>
+        <div class="cat-count">8 articles</div>
+      </a>
+      <a href="catalogue.html?cat=batterie" class="cat-card">
+        <div class="cat-icon-wrap" style="background:#FFF8E8">🥁</div>
+        <div class="cat-name">Batterie & Perc.</div>
+        <div class="cat-count">11 articles</div>
+      </a>
+      <a href="catalogue.html?cat=studio" class="cat-card">
+        <div class="cat-icon-wrap" style="background:#E8FFF0">🎚️</div>
+        <div class="cat-name">Studio & Son</div>
+        <div class="cat-count">9 articles</div>
+      </a>
+      <a href="catalogue.html?cat=vent" class="cat-card">
+        <div class="cat-icon-wrap" style="background:#FFF0F8">🎷</div>
+        <div class="cat-name">Instruments à vent</div>
+        <div class="cat-count">6 articles</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUITS VEDETTES -->
+<section class="section" style="padding-top:0">
+  <div class="section-inner">
+    <div class="section-header">
+      <div>
+        <p class="section-eyebrow">Sélection du moment</p>
+        <h2 class="section-title">Produits vedettes</h2>
+      </div>
+      <a href="catalogue.html" class="see-all">Tout le catalogue <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="products-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- BANNIÈRE PROMO -->
+<div class="promo-banner">
+  <div class="promo-text">
+    <p class="promo-eyebrow">Offre limitée · Juillet 2026</p>
+    <h2 class="promo-title">Pack Débutant Guitare<br>au meilleur prix</h2>
+    <p class="promo-sub">Cordes + médiators + accordeur + housse — tout inclus pour commencer.</p>
+    <img src="02.jpg" width="100" height="100" >
+    <img src="01.jpg" width="100" height="100" >
+    <a href="catalogue.html?cat=guitare" class="btn-primary" style="margin-top:24px">
+      <i class="fa-solid fa-guitar"></i> Voir le pack
+    </a>
+    </div>
+  <div class="promo-badge">
+    -20%<small>ce mois</small>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">
+          <a href="index.html" class="logo">
+            <div class="logo-mark"><i class="fa-solid fa-music"></i></div>
+            <div class="logo-name" style="color:white">Melo<span>Shop</span></div>
+          </a>
+        </div>
+        <p class="footer-desc">Votre spécialiste en accessoires musicaux à Douala. Livraison rapide, garantie 6 mois, paiement sécurisé.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Catalogue</div>
+        <a href="catalogue.html?cat=guitare">Guitare & Basse</a>
+        <a href="catalogue.html?cat=piano">Piano & Clavier</a>
+        <a href="catalogue.html?cat=batterie">Batterie</a>
+        <a href="catalogue.html?cat=studio">Studio & Son</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Informations</div>
+        <a href="#">À propos</a>
+        <a href="#">Livraison</a>
+        <a href="#">Garantie</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Contact</div>
+        <a href="tel:+237655211034"><i class="fa-solid fa-phone"></i> +237 6 55 21 10 34</a>
+        <a href="https://wa.me/237655211034" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+        <a href="#"><i class="fa-solid fa-location-dot"></i> Douala, Cameroun</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 MeloShop — Douala, Cameroun</span>
+      <div class="footer-social">
+        <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div id="toast"></div>
+
+<script src="data.js"></script>
+<script src="cart.js"></script>
+<script>
+  // Afficher les 8 premiers produits
+  const featured = PRODUCTS.slice(0, 8);
+  document.getElementById('featuredGrid').innerHTML = featured.map(p => productCard(p)).join('');
+  updateCartBadge();
+
+  function liveSearch() {
+    const q = document.getElementById('searchInput').value.trim();
+    if (q.length > 1) window.location = catalogue.html?q=${encodeURIComponent(q)};
+  }
+</script>
+</body>
+</html>
